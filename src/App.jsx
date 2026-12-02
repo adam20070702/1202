@@ -19,7 +19,7 @@ function App() {
     <Routes>
       <Route path="/" element={<Home />} />
       <Route path="/products" element={<Products />} />
-      <Route path="/uj-termek" element={<UjTermek />} />
+      <Route path="/uj-tip" element={<UjTermek />} />
       <Route path="/tipus/:id" element={<SingleProduct />} />
     </Routes>
     </>
