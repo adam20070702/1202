@@ -12,7 +12,7 @@ export default function Navbar() {
                     <NavLink to="/">
                         <button type="button" class="btn">Főoldal</button>
                     </NavLink>
-                    <NavLink to="/ujtermek">
+                    <NavLink to="/uj-tip">
                         <button type="button" class="btn">Új termék</button>
                     </NavLink>
                 </div>
